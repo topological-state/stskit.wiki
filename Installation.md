@@ -25,7 +25,7 @@ Install additional required packages from PyPI.
 
 # Installing stskit
 
-Download the stskit source code from the github repository. Users familiar with `git` may choose to clone the repository, else just download a packed `zip` file of the master branch and unpack it to a directory of your choice.
+Download the stskit source code from the github repository, master branch. Users familiar with `git` may choose to clone the repository, else just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of your choice.
 
 stskit is now ready to use.
 
