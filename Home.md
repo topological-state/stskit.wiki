@@ -17,9 +17,11 @@ _sts-charts_ is a graphical demo program with the following components:
 
 The project lays a focus on analyzing original schedule data, effective run times and (as low as possible) user configuration to visualize important data for efficient train disposition.
 
+Like Stellwerksim, the user interface and documentation (apart from these wiki pages) are in German.
+
 # Requirements and Installation
 
-stskit requires [Python](https://www.python.org/) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/). Like Stellwerksim, the user interface and documentation, apart from these wiki pages, are in German.
+stskit requires [Python](https://www.python.org/) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/).
 
 For installation, see the [Installation](https://github.com/topological-state/stskit/wiki/Installation) page.
 
