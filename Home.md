@@ -21,7 +21,7 @@ The project lays a focus on analyzing original schedule data, effective run time
 
 stskit requires [Python](https://www.python.org/) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/).
 
-For installation, see the Installation page.
+For installation, see the [Installation](https://github.com/topological-state/stskit/wiki/Installation) page.
 
 # License
 
