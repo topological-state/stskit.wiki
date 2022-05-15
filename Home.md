@@ -19,13 +19,13 @@ The project lays a focus on analyzing original schedule data, effective run time
 
 # Requirements and Installation
 
-stskit requires [https://www.python.org/](Python) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/).
+stskit requires [Python](https://www.python.org/) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/).
 
 For installation, see the Installation page.
 
 # License
 
-Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) http://creativecommons.org/licenses/by-nc-sa/4.0/
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) <http://creativecommons.org/licenses/by-nc-sa/4.0/>
 
 # Contributing
 
