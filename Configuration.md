@@ -4,9 +4,9 @@ Die Konfigurationsdatei definiert die Anschlussgruppen (= zusammengehörende Ein
 
 Die Konfiguration wird daher beim ersten Start nach gewissen Algorithmen erstellt, muss aber i.a. manuell nachbearbeitet werden. Solange dafür noch kein GUI implementiert ist, muss dies direkt in der JSON-Datei erfolgen. Bei JSON-Dateien auf Kommas und Klammern achten! Leerzeichen und Zeilenwechsel ausserhalb von Anführungszeichen können weggelassen werden. Umlaute im UTF-8 Encoding sind erlaubt, werden aber vom Plugin als `\u....` Codes geschrieben.
 
-Die folgende Beispieldatei zeigt, wie im Stellwerk Lötschberg Nord, Anschlüsse (z.b. die unter `KA Depot`) zusammgefasst werden. Der vorgeschlagene Gruppenname kann manuell abgeändert werden, damit der kurze Name `KA` für den Bahnhof zur Verfügung steht. Gruppennamen müssen unter allen Anschlussgruppen sowie Bahnsteiggruppen eindeutig sein!
+Die folgende Beispieldatei zeigt, wie im Stellwerk Lötschberg Nord, Anschlüsse (z.b. die unter `KA Depot`) zusammgefasst werden. Der vorgeschlagene Gruppenname kann manuell abgeändert werden, damit der kurze Name `KA` für den Bahnhof zur Verfügung steht. Gruppennamen müssen unter allen Anschlussgruppen sowie Bahnsteiggruppen eindeutig sein! Die Reihenfolge der Gleisnamen in den einzelnen Gruppen ist beliebig.
 
-Bei den Bahnhöfen habe ich z.B. die Bahnsteige des Autoverlads und des Personenbahnhofs zusammengefasst. Man kann die Bahnhofsteile auch separat lassen. Je nach Gleisplan können dadurch aber einzelne Züge im Bildfahrplan fehlen, weil die kürzeste Verbindung an dem Bahnhofteil vorbei führt.
+Bei den Bahnhöfen habe ich z.B. die Bahnsteige des Autoverlads und des Personenbahnhofs zusammengefasst. Man kann die Bahnhofsteile auch separat lassen. Je nach Gleisplan eines Stellwerks können dadurch aber Züge im Bildfahrplan fehlen, weil die kürzeste Verbindung an dem Bahnhofsteil vorbei führt.
 
 ```
 {
