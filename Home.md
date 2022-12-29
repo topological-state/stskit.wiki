@@ -1,4 +1,8 @@
-# English
+# sts-kit / sts-charts
+
+![github-social-abstract](https://user-images.githubusercontent.com/51272421/209990308-0e1f7472-0f08-4e87-982a-f4a749d7bf4d.png)
+
+## English
 
 _stskit_ provides graphical data analysis tools such as graphical timetable, track allocation and connection matrix
 that help you to play [Stellwerksim](https://www.stellwerksim.de) more efficiently.
@@ -6,8 +10,7 @@ that help you to play [Stellwerksim](https://www.stellwerksim.de) more efficient
 
 _stskit_ also implements a plugin client interface in Python that you can use in your own plugin development.
 
-
-## Main features
+### Main features
 
 The main program _sts-charts_ features the following visual components:
 
@@ -24,7 +27,7 @@ The plugin client interface exposes the complete Stellwerksim plugin interface i
 
 Like Stellwerksim, the user interface and documentation are in German.
 
-# Deutsch
+## Deutsch
 
 _stskit_ bietet grafische Darstellungen wie Bildfahrplan, Gleisbelegung und Anschlussmatrix zu [Stellwerksim](https://www.stellwerksim.de).
 [Stellwerksim](https://www.stellwerksim.de) ist ein online Stellwerksimulatorspiel.
@@ -33,7 +36,7 @@ _stskit_ liest die Live-Daten des laufenden Spiels aus und wertet sie grafisch a
 _stskit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in Python, die du auch in eigenen Projekten verwenden kannst.
 
 
-## Hauptmerkmale
+### Hauptmerkmale
 
 Das Hauptprogramm _sts-charts_ beinhaltet die folgenden grafischen Komponenten:
 
