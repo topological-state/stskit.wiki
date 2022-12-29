@@ -1,34 +1,47 @@
-_stskit_ provides a Python interface and visualization plug-ins for Stellwerksim
+# English
 
+_stskit_ provides graphical data analysis tools such as graphical timetable, track allocation and connection matrix
+that help you to play [Stellwerksim](https://www.stellwerksim.de) more efficiently.
 [Stellwerksim](https://www.stellwerksim.de) is a collaborative online railroad traffic controller simulation game.
-The stskit project implements a plugin client interface in the Python language providing access to game data for visualization and analysis.
-The project includes the client code that you can use in your own developments as well as the _sts-charts_ program that may help you to play Stellwerksim more efficiently.
 
-# Main features
+_stskit_ also implements a plugin client interface in Python that you can use in your own plugin development.
 
-The plugin client interface exposes the complete Stellwerksim plugin interface in a Python object structure. All client-server communication is asynchronous, based on the [trio](https://trio.readthedocs.io/en/stable/index.html) library.
 
-_sts-charts_ is a graphical demo program with the following components:
+## Main features
 
-- Detailed track occupancy diagram. Possible conflicts and coupling maneuvers are highlighted. Delays are estimated based on original data and adjusted at long stops.
-- Arrival and departure diagrams
+The main program _sts-charts_ features the following visual components:
+
+- Graphical and textual timetables
+- Track allocation diagram
+- Entrance/Exit tables
+- Connection matrix
 - Event ticker
 - Network graph (experimental)
 
 The project lays a focus on analyzing original schedule data, effective run times and (as low as possible) user configuration to visualize important data for efficient train disposition.
 
-Like Stellwerksim, the user interface and documentation (apart from these wiki pages) are in German.
+The plugin client interface exposes the complete Stellwerksim plugin interface in a Python object structure. All client-server communication is asynchronous, based on the [trio](https://trio.readthedocs.io/en/stable/index.html) library.
 
-# Requirements and Installation
+Like Stellwerksim, the user interface and documentation are in German.
 
-stskit requires [Python](https://www.python.org/) 3.8 or higher. The [Miniconda](https://docs.conda.io/en/latest/miniconda.html) distribution is recommended. All required packages are readily available from Conda or [PyPI](https://pypi.org/).
+# Deutsch
 
-For installation, see the [Installation](https://github.com/topological-state/stskit/wiki/Installation) page.
+_stskit_ bietet grafische Darstellungen wie Bildfahrplan, Gleisbelegung und Anschlussmatrix zu [Stellwerksim](https://www.stellwerksim.de).
+[Stellwerksim](https://www.stellwerksim.de) ist ein online Stellwerksimulatorspiel.
+_stskit_ liest die Live-Daten des laufenden Spiels aus und wertet sie grafisch aus, um dich bei der Disposition bestmöglich zu unterstützen.
 
-# License
+_stskit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in Python, die du auch in eigenen Projekten verwenden kannst.
 
-Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) <http://creativecommons.org/licenses/by-nc-sa/4.0/>
 
-# Contributing
+## Hauptmerkmale
 
-Contributions are welcome in all aspects of the project, most urgently in the development of the Qt-based user interface.
+Das Hauptprogramm _sts-charts_ beinhaltet die folgenden grafischen Komponenten:
+
+- Grafische und textuelle Fahrpläne
+- Gleisbelegungsplan
+- Einfahrts- und Ausfahrtstabellen
+- Anschlussmatrix
+- Ereignisticker
+- Netzwerkgraf (in Entwicklung)
+
+Der Fokus des Projekts liegt auf der Auswertung von Fahrplandaten und der aktuellen Betriebslage, um eine möglichst reibungslose Disposition der Gleisanlagen zu ermöglichen.
