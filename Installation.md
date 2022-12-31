@@ -53,6 +53,26 @@ Starte ein Stellwerk mit Stellwerksim, bevor du sts-chart startest.
 Das Hauptfenster von sts-charts öffnet und verbindet sich mit dem laufenden Stellwerk. Um sts-charts zu beenden, schliesse das Hauptfenster.
 
 
+## Schritt 5 (optional): Script erstellen
+
+Um das Programm mittels Doppelklick zu starten, kann eine Batch-Datei, z.b. `stscharts.bat`, mit folgendem Inhalt erstellt werden.
+Hierbei muss ggf. in der vierten Zeile der Pfad zur Miniconda3-Installation korrigiert werden.
+Miniconda3 kann systemweit oder nur für einen User installiert worden sein.
+Im letzteren Fall befindet es sich unter `C:\Users\{username}\miniconda3`.
+
+    @echo OFF
+    rem stscharts starten
+    rem hier den Pfad zur Miniconda-Installation angeben
+    set CONDAPATH=C:\ProgramData\Miniconda3
+    set ENVNAME=sts
+    set ENVPATH=%CONDAPATH%\envs\%ENVNAME%
+    call  %CONDAPATH%\Scripts\activate.bat %ENVPATH%
+    python stscharts.py
+
+
+[Codebeispiel basiert auf https://gist.github.com/maximlt/531419545b039fa33f8845e5bc92edd6]
+
+
 ### Kommandozeilen-Optionen
 
 Ohne Angabe verbindet sich sts-chart mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
@@ -105,7 +125,7 @@ _sts-charts_ is the main program contained in stskit. Start Stellwerksim and ope
 
 Open a terminal (or Anaconda prompt on Windows). Enter the following commands, replacing `stskit-directory` by the directory that contains `stscharts.py`.
 
-    conda activate mysts
+    conda activate sts
     cd stskit-directory
     python stscharts.py
 
