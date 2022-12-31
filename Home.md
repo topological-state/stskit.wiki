@@ -38,13 +38,44 @@ _stskit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in 
 
 ### Hauptmerkmale
 
-Das Hauptprogramm _sts-charts_ beinhaltet die folgenden grafischen Komponenten:
-
 - Grafische und textuelle Fahrpläne
+  - Automatische Verspätungsprognose entlang der Zugketten
+  - Korrekturmöglichkeiten und Erfassung von Abhängigkeiten (Anschlüsse, Kreuzungen, Überholungen)
 - Gleisbelegungsplan
+  - Warnung vor Gleis- und Sektorkonflikten
+  - Hervorhebung von Kupplungsvorgängen
 - Einfahrts- und Ausfahrtstabellen
+  - Abschätzung der effektiven Ein- und Ausfahrtszeiten
 - Anschlussmatrix
 - Ereignisticker
-- Netzwerkgraf (in Entwicklung)
+- Asynchrone, objektorientierte Python-Schnittstelle für Stellwerksim-Plugins
+
 
 Der Fokus des Projekts liegt auf der Auswertung von Fahrplandaten und der aktuellen Betriebslage, um eine möglichst reibungslose Disposition der Gleisanlagen zu ermöglichen.
+Verspätungen werden entlang der Zugketten hochgerechnet und können vom Fdl korrigiert werden.
+
+
+### Entwicklungsstand
+
+In der aktuellen Version leistet mir _stskit_ jeweils wertvolle Dienste beim Spielen von Stellwerksim.
+Das Programm hat allerdings noch einige Mängel, speziell was die Anwenderfreundlichkeit betrifft.
+Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, Konfigurationsdateien von Hand zu bearbeiten.
+Ich hoffe trotzdem, dass das Programm für die einen oder anderen nützlich ist und bitte um Nachsicht und Geduld, wenn nicht alles reibungslos funktioniert.
+
+Als Alleinentwickler kann ich leider keine Garantien abgeben und nicht auf alle individuellen Problemfälle eingehen.
+Helft euch bitte auch untereinander, in den [Discussions](https://github.com/topological-state/stskit/discussions), 
+im [STS-Forum](https://www.stellwerksim.de/forum/viewforum.php?f=96) oder im STS-Chat.
+Offensichtliche Fehler könnt ihr unter [Issues](https://github.com/topological-state/stskit/issues) melden,
+Wünsche in den [Discussions](https://github.com/topological-state/stskit/discussions).
+
+
+#### Hauptsächliche Mängel
+
+* Die Plugin-Schnittstelle kennt nur Gleise, keine Bahnhöfe. Die Zuordnung von Gleisen zu Bahnhöfen ist daher oft fehlerhaft und muss von Hand in Konfigurationsdateien korrigiert werden.
+* Die Streckenberechnung ist in einigen Stellwerken fehlerhaft, z.B. in solchen mit Schnellfahrstrecken, die über unsichtbare Bahnsteige mit dem Stammnetz verbunden sind, ohne dass effektiv ein Gleis besteht.
+
+
+#### Mitarbeit
+
+* Erfahrene Python-, Matplotlib- und Qt-Entwickler dürfen sich gerne melden.
+* Hosting von ausführbaren Programmdateien.
