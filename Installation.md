@@ -81,6 +81,11 @@ Ausführbare Programmdateien für Windows 10 werden sobald verfügbar hier angek
 
 Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
 
+### Windows 10
+
+SHA256: 8b7858681f7c042b494d7ad41ce1791211d7bf3b67dae486a2c8e4e53c39b3f5
+MD5: 328256cc7d533ba9347841589ad8bf16
+
 
 ## Schritt 2: Stellwerksim und sts-chart starten
 
