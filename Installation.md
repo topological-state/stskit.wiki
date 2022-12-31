@@ -70,10 +70,27 @@ Im letzteren Fall befindet es sich unter `C:\Users\{username}\miniconda3`.
     python stscharts.py
 
 
-[Codebeispiel basiert auf https://gist.github.com/maximlt/531419545b039fa33f8845e5bc92edd6]
+[Codebeispiel basiert auf https://gist.github.com/maximlt/531419545b039fa33f8845e5bc92edd6 ]
 
 
-### Kommandozeilen-Optionen
+# Ausführbare Programmdatei
+
+## Schritt 1: Programmdatei herunterladen
+
+Ausführbare Programmdateien für Windows 10 werden sobald verfügbar hier angekündigt.
+
+Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
+
+
+## Schritt 2: Stellwerksim und sts-chart starten
+
+Starte ein Stellwerk mit Stellwerksim.
+
+Starte das Programm stscharts.exe.
+
+
+
+# Kommandozeilen-Optionen
 
 Ohne Angabe verbindet sich sts-chart mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
 
