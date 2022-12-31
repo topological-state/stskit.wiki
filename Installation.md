@@ -108,10 +108,12 @@ At this time, the recommended Python version is 3.9. However, stskit is compatib
 
 The following instructions are based on the recommended [Miniconda distribution](https://docs.conda.io/en/latest/miniconda.html). Conda tries to ensure that the versions of installed packages are compatible. Furthermore, it allows you to create separate environments for different applications, which can help to avoid version conflicts. However, other distributions including the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well.
 
-Install Conda according to [their installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
+## Step 1: Installing Miniconda
+
+Install Miniconda3 according to [their installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 
-# Installing required packages
+## Step 2: Installing required packages
 
 Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
@@ -127,16 +129,11 @@ Install additional required packages from PyPI.
 
     pip install trio qtrio untangle networkx
 
-# Installing stskit
+## Step 3: Installing stskit
 
 Download the stskit source code from the github repository, master branch. Users familiar with `git` may choose to clone the repository, else just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of your choice.
 
-stskit is now ready to use.
-
-For the convenience of running the sts-charts program, you may want to create script/batch files with the commands shown in the _Running sts-charts_ section.
-
-
-# Running sts-charts
+## Step 4: Running sts-charts
 
 _sts-charts_ is the main program contained in stskit. Start Stellwerksim and open a stellwerk before starting sts-charts.
 
@@ -148,7 +145,8 @@ Open a terminal (or Anaconda prompt on Windows). Enter the following commands, r
 
 sts-charts will open its main window and connect to the locally running stellwerk. To terminate sts-charts, close the main window.
 
-## Command Line Options
+
+# Command Line Options
 
 By default, sts-charts connects to the running stellwerk on the local host. To specify another host and/or port:
 
