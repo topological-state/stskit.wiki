@@ -1,3 +1,70 @@
+English text below.
+
+# Allgemeines
+
+_sts-kit_ wird auf eine der folgenden Weisen installiert und ausgeführt:
+
+- Quelltext mit Python-Installation. Dieser Weg wird empfohlen, erfordert aber etwas Kenntnis vom Umgang mit einer Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
+- Ausführbare Programmdatei für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt aber keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Neue Versionen werden nur sporadisch bereitgestellt.
+
+
+# Python-Installation
+
+Die empfohlene Python-Version ist 3.9. stskit ist kompatibel mit Python 3.8-3.10.
+
+## Schritt 1: Miniconda installieren
+
+Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen und installieren, z.B. latest Miniconda3 Windows 64-bit.
+
+## Schritt 2: Notwendige Pakete installieren
+
+Öffne ein Terminal (Linux, Mac) bzw. den Anaconda prompt (Windows).
+
+Erstelle eine neue Umgebung für sts:
+
+    conda create -q --yes -n sts "python>=3.9" pip matplotlib numpy pandas pyqt
+
+Aktiviere die Umgebung:
+
+    conda activate sts
+
+Installiere weitere Pakete:
+
+    pip install trio qtrio untangle networkx
+
+
+## Schritt 3: stskit installieren
+
+Lade den stskit Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) aus dem GitHub repository herunter und entpacke ihn in ein Zielverzeichnis deiner Wahl.
+
+Anwender, die mit `git` vertraut sind, können das Repository stattdessen mit `git` klonen.
+
+
+## Schritt 4: Stellwerksim und sts-chart starten
+
+Starte ein Stellwerk mit Stellwerksim, bevor du sts-chart startest.
+
+Öffne ein Terminal oder den Anaconda Prompt auf Windows und gib folgende Befehle ein. `stskit-directory` sollte das Verzeichnis sein, das die Datei `stscharts.py` enthält:
+
+    conda activate sts
+    cd stskit-directory
+    python stscharts.py
+
+Das Hauptfenster von sts-charts öffnet und verbindet sich mit dem laufenden Stellwerk. Um sts-charts zu beenden, schliesse das Hauptfenster.
+
+
+### Kommandozeilen-Optionen
+
+Ohne Angabe verbindet sich sts-chart mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
+
+    python stscharts.py --host other-host --port 12345
+
+Wenn Fehler auftreten, erstellt stskit eine Protokolldatei `stskit.log` im aktuellen Verzeichnis. Für mehr Details kann ein niedriger Log Level (WARNING, INFO or DEBUG) eingestellt werden. Ausserdem kann der Name der Protokolldatei angegeben werden:
+
+    python stscharts.py --log-level DEBUG --log-file mylog.log
+
+
+
 # Installing Python
 
 At this time, the recommended Python version is 3.9. However, stskit is compatible with 3.8-3.10.
@@ -11,13 +78,13 @@ Install Conda according to [their installation instructions](https://conda.io/pr
 
 Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
-Set up a new environment for stskit. Here, `mysts` is the name of the Conda environment - you may choose a different one.
+Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n mysts "python>=3.8" pip matplotlib numpy pandas pyqt
+    conda create -q --yes -n sts "python>=3.9" pip matplotlib numpy pandas pyqt
 
 Activate the new environment.
 
-    conda activate mysts
+    conda activate sts
 
 Install additional required packages from PyPI.
 
