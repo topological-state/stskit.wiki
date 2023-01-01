@@ -17,6 +17,7 @@
 - Abhängigkeiten: graue Pfeile
 - Zuginfo
   - für Zuginfo, Zug anklicken
+  - alle in einem Konflikt stehende Züge werden aufgelistet
 
 # Werkzeuge
 
