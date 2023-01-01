@@ -38,7 +38,7 @@
   - zurücksetzen
 
 Um eine Abhängigkeit zu setzen, müssen zwei Slots ausgewählt werden.
-Der erste (gelb) markiert den wartenden Zug, der zweite (hellblau) den abzuwartenden Zug.
+Der erste (Auswahl, gelb) markiert den wartenden Zug, der zweite (Referenz, hellblau) den abzuwartenden Zug.
 
 Achtung: es können mehr als zwei Slots ausgewählt sein!
 Auf den Hintergrund klicken, um die Auswahl aufzuheben.
