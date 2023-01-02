@@ -1,8 +1,30 @@
-Jedes Stellwerk verfügt über eine Konfigurationsdatei im JSON-Format, die beim ersten Start im Homeverzeichnis des Users erstellt wird. Der Dateinamen setzt sich aus der Stellwerk-ID und der Endung `json` zusammen. Das Beispiel unten zeigt die Datei `812.json`.
+Jedes Stellwerk verfügt über eine Konfigurationsdatei, die beim ersten Start im Homeverzeichnis des Users erstellt wird.
+Die Konfigurationsdatei deklariert Anschlussgruppen, Bahnsteige, Sektoren, Bahnhöfe und Strecken.
+
+Die Konfiguration wird beim ersten Start eines Stellwerks nach gewissen Algorithmen erstellt, muss aber i.a. manuell nachbearbeitet werden. Solange dafür noch keine Benutzerschnittstelle implementiert ist, muss dies direkt in der Konfigurationsdatei erfolgen.
+
+# Name, Speicherort und Format
+
+Die Konfigurationsdateien befinden sich per Voreinstellung im Homeverzeichnis des Users.
+Ein anderes Verzeichnis kann über eine Kommandozeilenoption gewählt werden.
+Der Dateinamen setzt sich aus der Stellwerk-ID und der Endung `json` zusammen.
+Das Beispiel unten zeigt die Datei `812.json`.
+
+Der Inhalt der Konfigurationsdateien ist im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).
+Bei JSON-Dateien auf Kommas und Klammern achten!
+Leerzeichen und Zeilenwechsel ausserhalb von Anführungszeichen können weggelassen werden. 
+Umlaute im UTF-8 Encoding sind erlaubt, werden aber vom Plugin als `\u....` Codes geschrieben.
+
+
+# Gleiszuordnung
 
 Die Konfigurationsdatei definiert die Anschlussgruppen (= zusammengehörende Ein- und Ausfahrten) sowie die Bahnhöfe (= zusammengehörende Bahnsteige, auch Bahnsteiggruppen genannt). Diese Zuordnungen werden von der Plugin-Schnittstelle nicht konsistent geliefert bzw. in den Stellwerken nicht konsistent definiert. Möglicherweise gibt es hierbei auch Präferenzen der jeweiligen Benutzer.
 
-Die Konfiguration wird daher beim ersten Start nach gewissen Algorithmen erstellt, muss aber i.a. manuell nachbearbeitet werden. Solange dafür noch kein GUI implementiert ist, muss dies direkt in der JSON-Datei erfolgen. Bei JSON-Dateien auf Kommas und Klammern achten! Leerzeichen und Zeilenwechsel ausserhalb von Anführungszeichen können weggelassen werden. Umlaute im UTF-8 Encoding sind erlaubt, werden aber vom Plugin als `\u....` Codes geschrieben.
+# Sektorzuordnung
+
+# Streckendefinition
+
+# Beispiel Lötschberg Nord
 
 Die folgende Beispieldatei zeigt, wie im Stellwerk Lötschberg Nord, Anschlüsse (z.b. die unter `KA Depot`) zusammgefasst werden. Der vorgeschlagene Gruppenname kann manuell abgeändert werden, damit der kurze Name `KA` für den Bahnhof zur Verfügung steht. Gruppennamen müssen unter allen Anschlussgruppen sowie Bahnsteiggruppen eindeutig sein! Die Reihenfolge der Gleisnamen in den einzelnen Gruppen ist beliebig.
 
