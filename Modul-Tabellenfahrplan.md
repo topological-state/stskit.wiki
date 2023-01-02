@@ -38,7 +38,7 @@ Diese Spalte zeigt, nach welchen Abhängigkeiten die Verspätung berechnet wird.
 Jedem Fahrplanziel ist eine automatische Abhängigkeit zugeordnet, die von stskit intern verwaltet wird.
 Ausserdem kann der Fdl weitere Abhängigkeiten anfügen.
 
-Automatische Abhängigkeiten sind:
+## Automatische Abhängigkeiten
 
 - Einfahrt: Verfolgt die Verspätung noch nicht eingefahrener Züge
 - Plan: Fahrplanmässiger Halt, wenn möglich Verspätung aufholen
@@ -47,6 +47,8 @@ Automatische Abhängigkeiten sind:
 - Kupplung: Verspätungsberechnung bei Kupplung
 - Flügelung: Verspätungsberechnung bei Flügelung
 - Flag: Verspätung wird durch Flag (Ersatz/Kupplung/Flügelung) bestimmt
+
+## Vom Fdl verwaltete Abhängigkeiten
 
 - Abfahrt: Abfahrt eines anderen Zuges abwarten
 - Ankunft: Ankunft eines anderen Zuges abwarten
