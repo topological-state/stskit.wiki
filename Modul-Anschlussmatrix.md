@@ -17,6 +17,8 @@ Die Zeit zwischen Ankunft und Abfahrt muss länger als die benötigte Umsteigeze
 
 Die Zahl in den Feldern gibt die Verspätung an, die der Zug haben wird, wenn er den Anschluss abwartet.
 
+Flügelungen sind an zwei grauen Feldern in einer Spalte erkennbar.
+
 # Aktionen
 
 Folgende Elemente sind durch Klicken auswählbar:
