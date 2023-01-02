@@ -19,17 +19,11 @@ Die Zahl in den Feldern gibt die Verspätung an, die der Zug haben wird, wenn er
 
 Flügelungen sind an zwei grauen Feldern in einer Spalte erkennbar.
 
-# Aktionen
+# Werkzeuge
 
-Folgende Elemente sind durch Klicken auswählbar:
-
-- Farbiges feld: wählt eine Relation aus
-- Hintergrund: Auswahl löschen
-- Zug aus Ankunfts- oder Abfahrtsliste: wählt die ganze Spalte bzw. Zeile aus
-
-Folgende Aktionen der Werkzeugleiste können auf eine gewählten Anschluss angewendet werden.
-Alle Aktionen haben ein Tastaturkürzel.
-Das Kürzel wird im Tooltip angezeigt.
+Einer oder mehrere Anschlüsse werden durch Klicken auf die farbigen Felder oder die Zugbeschriftung ausgewählt.
+Klicken auf den Hintergrund löscht die Auswahl.
+Auf ausgewählte Anschlüsse können folgende Aktionen der Werkzeugleiste angewendet werden.
 
 - Zug verbergen
 - Verborgene züge wieder anzeigen
@@ -38,6 +32,9 @@ Das Kürzel wird im Tooltip angezeigt.
 - Anschluss auflösen
 - Anschlussstatus zurücksetzen
 - Wartezeit erhöhen/erniedrigen
+
+Alle Aktionen haben ein Tastaturkürzel.
+Das Kürzel wird im Tooltip angezeigt.
 
 # Einstellungen
 
