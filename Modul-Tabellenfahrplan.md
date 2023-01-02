@@ -6,3 +6,15 @@ Auf der linken Seite werden alle (dem Plugin bekannten) Züge aufgelistet.
 Die Zugliste kann durch Klicken auf einen Spaltentitel sortiert werden.
 Durch Klicken auf einen Zug wird sein Fahrplan auf der rechten Seite eingeblendet.
 Falls vorhanden, wird zudem der Fahrplan des Folgezugs eingeblendet.
+
+# Zugliste
+
+- zid: Die Zeilennummer ist die Zugsnummer, die vom Simulator intern verwendet wird und für den Benutzer normalerweise nicht sichtbar ist.
+- Status
+  - E: noch nicht eingefahren
+  - S: im Stellwerk sichtbar
+  - A: ausgefahren.
+- Zugnummer, Von, Nach, Verspätung: entsprechen den Informationen im Simulator
+
+
+# Zugfahrplan
