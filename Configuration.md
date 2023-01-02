@@ -1,5 +1,6 @@
 Jedes Stellwerk verfügt über eine Konfigurationsdatei, die beim ersten Start im Homeverzeichnis des Users erstellt wird.
 Die Konfigurationsdatei deklariert Anschlussgruppen, Bahnsteige, Sektoren, Bahnhöfe und Strecken.
+Diese Zuordnungen werden von der Plugin-Schnittstelle nicht konsistent geliefert bzw. in den Stellwerken nicht konsistent definiert. Möglicherweise gibt es hierbei auch Präferenzen der jeweiligen Benutzer.
 
 Die Konfiguration wird beim ersten Start eines Stellwerks nach gewissen Algorithmen erstellt, muss aber i.a. manuell nachbearbeitet werden. Solange dafür noch keine Benutzerschnittstelle implementiert ist, muss dies direkt in der Konfigurationsdatei erfolgen.
 
@@ -11,18 +12,38 @@ Der Dateinamen setzt sich aus der Stellwerk-ID und der Endung `json` zusammen.
 Das Beispiel unten zeigt die Datei `812.json`.
 
 Der Inhalt der Konfigurationsdateien ist im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).
+Er gliedert sich in die im weiteren beschriebenen Abschnitte.
+
 Bei JSON-Dateien auf Kommas und Klammern achten!
 Leerzeichen und Zeilenwechsel ausserhalb von Anführungszeichen können weggelassen werden. 
 Umlaute im UTF-8 Encoding sind erlaubt, werden aber vom Plugin als `\u....` Codes geschrieben.
 
+# Anschlussgruppen
 
-# Gleiszuordnung
+Anschlussgruppen fassen zusammengehörende Ein- und Ausfahrten zusammen, wenn diese separate Namen oder Gleisnummern haben.
+Anschlussgruppen erscheinen in stskit v.a. im [Modul Ein-/Ausfahrten](Modul-Ein--Ausfahrten).
 
-Die Konfigurationsdatei definiert die Anschlussgruppen (= zusammengehörende Ein- und Ausfahrten) sowie die Bahnhöfe (= zusammengehörende Bahnsteige, auch Bahnsteiggruppen genannt). Diese Zuordnungen werden von der Plugin-Schnittstelle nicht konsistent geliefert bzw. in den Stellwerken nicht konsistent definiert. Möglicherweise gibt es hierbei auch Präferenzen der jeweiligen Benutzer.
+# Bahnhöfe und Bahnsteiggruppen
+
+Bahnsteiggruppen fassen zu einem Bahnhof gehörende Bahnsteige zusammen.
+
+Stellwerksim definiert kein separates Konzept eines Bahnhofs (Fahrziele sind immer Gleise).
+Oft können Bahnhöfe anhand eines Präfix im Gleisnamen erkannt werden, oft aber auch nicht.
+Ob gewisse Bahnhofteile wie Abstellgruppen als separate Bahnhöfe erfasst werden, ist zu einem gewissen Grad auch Geschmackssache.
+
+In stskit wird die Bahnsteiggruppierung z.B. im [Modul Gleisbelegung](Modul-Gleisbelegung) deutlich.
 
 # Sektorzuordnung
 
+Gleise können in Sektoren unterteilt sein, wenn mehrere Züge hintereinander halten.
+In stskit wird die Sektorzuordnung für Sektorwarnungen im [Modul Gleisbelegung](Modul-Gleisbelegung) verwendet.
+
+Wenn Sektoren wie üblich durch einen Buchstaben hinter der Gleisnummer angegeben werden, arbeitet die automatische Erkennung zuverlässig.
+
+
 # Streckendefinition
+
+...
 
 # Beispiel Lötschberg Nord
 
