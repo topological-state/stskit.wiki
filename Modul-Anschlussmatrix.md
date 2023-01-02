@@ -1,5 +1,5 @@
-Die Anschlussmatrix zeigt den Status der aktuellen Anschlüsse.
-_Anschlüsse_ sind Relationen zwischen Ankünften und Abfahrten in einem Bahnhof, 
+Die Anschlussmatrix zeigt den Status der Anschlüsse.
+Anschlüsse sind Relationen zwischen Ankünften und Abfahrten in einem Bahnhof, 
 die fahrplanmässig innerhalb eines bestimmten Zeitfensters liegen.
 Die Zeit zwischen Ankunft und Abfahrt muss länger als die benötigte Umsteigezeit und kürzer als die maximale Anschlusszeit sein.
 
@@ -37,7 +37,6 @@ Das Kürzel wird im Tooltip angezeigt.
 - Anschlussstatus zurücksetzen
 - Wartezeit erhöhen/erniedrigen
 
-
 # Einstellungen
 
 Auf der Einstellungsseite einstellbar sind:
@@ -45,3 +44,8 @@ Auf der Einstellungsseite einstellbar sind:
 - Umsteigezeit
 - Anschlusszeit
 - Zusammensetzung der Zugbeschriftung (Gleis, Zugnummer, Zeit, Verspätung)
+
+# Bemerkungen
+
+Anschlüsse sind allein durch die Fahrplanzeiten gegeben.
+Die Matrix kann Güterzüge oder S-Bahnzüge oder in entgegengesetzter Richtung verkehrende Züge nicht automatisch herausfiltern.
