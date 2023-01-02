@@ -15,6 +15,16 @@ Eines oder zwei Liniensegmente werden durch Anklicken ausgewählt.
 Die Auswahl wird durch Klicken auf den Hintergrund gelöscht.
 Auf die gewählten Liniensegmente können folgende Aktionen aus der Werkzeugleiste angewendet werden.
 
+- Abfahrtsverspätung einstellen
+  - +/- 1 Minute
+  - bei Abhängigkeit: zusätzliche Wartezeit
+- Abhängigkeit bearbeiten
+  - Ankunft/Kreuzung abwarten
+  - Abfahrt/Überholung abwarten
+  - zurücksetzen
+
+Um eine Abhängigkeit zu setzen, müssen zwei Segmente ausgewählt werden.
+Das erste (Auswahl, gelb) markiert den wartenden Zug, das zweite (Referenz, hellblau) den abzuwartenden Zug.
 
 
 # Einstellungen
@@ -24,11 +34,16 @@ Es gibt zwei Arten, die Strecke auszuwählen:
 
 ## Vordefinierte Strecke aus der Anlangenkonfiguration
 
+Strecken können in der [Anlagenkonfiguration](Configuration) manuell definiert und mit einem beliebigen Namen versehen werden.
+Die Namen werden in der Auswahlbox aufgeführt.
 
-[Konfiguration](Configuration)
-
+Beim ersten Start eines Stellwerks, werden automatisch alle Strecken zwischen den verschiedenen Ein- und Ausfahrten hinzugefügt.
+Diese entsprechen der automatischen Streckenwahl (s.u.) und sind möglicherweise nicht sinnvoll.
+In diesen Fällen muss die Konfiguration manuell bearbeitet werden.
 
 ## Anfangs- und Endpunkt
+
+Um diese Methode zu verwenden, darf keine vordefinierte Strecke ausgewählt sein.
 
 Bei Auswahl eines Anfangs- und Endpunkts sucht das Programm den kürzesten Weg und schliesst die auf dem Weg liegenden Bahnhöfe ein.
 Dabei können je nach Stellwerk auch unerwartete Ergebnisse auftreten.
