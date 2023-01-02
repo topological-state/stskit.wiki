@@ -25,7 +25,7 @@ Es gibt zwei Arten, die Strecke auszuwählen:
 ## Vordefinierte Strecke aus der Anlangenkonfiguration
 
 
-(Konfiguration)[Configuration]
+(Konfiguration)[./Configuration]
 
 
 ## Anfangs- und Endpunkt
