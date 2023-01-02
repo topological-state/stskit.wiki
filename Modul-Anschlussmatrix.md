@@ -48,3 +48,4 @@ Auf der Einstellungsseite einstellbar sind:
 
 Anschlüsse sind allein durch die Fahrplanzeiten gegeben.
 Die Matrix kann Güterzüge oder S-Bahnzüge oder in entgegengesetzter Richtung verkehrende Züge nicht automatisch herausfiltern.
+Güterzüge oder verspätete Züge können durch die Aktion _Zug verbergen_ aus der Matrix entfernt werden.
