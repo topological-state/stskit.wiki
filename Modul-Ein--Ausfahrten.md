@@ -25,3 +25,9 @@ Für Zuginfo, Zug anklicken.
 Alle in einem Konflikt stehende Züge werden aufgelistet
 Es können mehr als zwei Slots ausgewählt sein!
 Auf den Hintergrund klicken, um die Auswahl aufzuheben.
+
+# Bemerkungen
+
+Ein- und Ausfahrten werden intern wie Gleise gehandhabt.
+Wenn in einem Stellwerk wie im Beispiel oben eine Einfahrt den gleichen Namen wie ein Gleis hat, 
+werden beide dargestellt und mit einer Warnung versehen.
