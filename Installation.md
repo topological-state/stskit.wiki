@@ -5,12 +5,12 @@ English text below.
 _stskit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a. Linux, Windows, MacOS). Das Programm wird auf eine der folgenden Weisen installiert und ausgeführt:
 
 - Quelltext mit Python-Installation. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
-- Ausführbare Programmdatei für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt aber keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Neue Versionen werden nur sporadisch bereitgestellt.
+- Ausführbare Programmdatei für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Neue Versionen werden nur sporadisch bereitgestellt.
 
 
 # Python-Installation
 
-Die empfohlene Python-Version ist 3.9. stskit ist kompatibel mit Python 3.8-3.10.
+Die empfohlene Python-Version ist 3.10. stskit ist kompatibel mit Python 3.8 und neuer.
 
 ## Schritt 1: Miniconda installieren
 
@@ -83,15 +83,15 @@ Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
 
 ### Windows 10
 
-[zip-file, windows 10, 2022-12-31](https://www.muntwiler.net/nextcloud/index.php/s/wFFkimppaFRm9B7)
+[zip-file, windows 10, 2023-01-04](https://www.muntwiler.net/nextcloud/index.php/s/9ta2p7nmKR8Cgao)
 
-    SHA256: 8b7858681f7c042b494d7ad41ce1791211d7bf3b67dae486a2c8e4e53c39b3f5
-    MD5: 328256cc7d533ba9347841589ad8bf16
+    SHA256: 7f7368ff29fe142907d7a2776c25923038f92127c271ba904ccc1d991021c8d2
+    MD5: 7b7023b4e3cc313af2f1ca565b6180f0
 
 
 ## Schritt 2: Stellwerksim und sts-chart starten
 
-Starte ein Stellwerk mit Stellwerksim.
+Starte ein Stellwerk im Stellwerksim.
 
 Starte das Programm stscharts.exe.
 
@@ -111,7 +111,7 @@ Wenn Fehler auftreten, erstellt stskit eine Protokolldatei `stskit.log` im aktue
 
 # Installing Python
 
-At this time, the recommended Python version is 3.9. However, stskit is compatible with 3.8-3.10.
+At this time, the recommended Python version is 3.10. However, stskit is compatible with 3.8 and newer.
 
 The following instructions are based on the recommended [Miniconda distribution](https://docs.conda.io/en/latest/miniconda.html). Conda tries to ensure that the versions of installed packages are compatible. Furthermore, it allows you to create separate environments for different applications, which can help to avoid version conflicts. However, other distributions including the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well.
 
