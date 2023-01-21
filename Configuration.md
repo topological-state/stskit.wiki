@@ -1,16 +1,20 @@
-Jedes Stellwerk verfügt über eine Konfigurationsdatei, die beim ersten Start im Homeverzeichnis des Users erstellt wird.
-Die Konfigurationsdatei deklariert Anschlussgruppen, Bahnsteige, Sektoren, Bahnhöfe und Strecken.
-Diese Zuordnungen werden von der Plugin-Schnittstelle nicht konsistent geliefert bzw. in den Stellwerken nicht konsistent definiert. Möglicherweise gibt es hierbei auch Präferenzen der jeweiligen Benutzer.
-
-Die Konfiguration wird beim ersten Start eines Stellwerks nach gewissen Algorithmen erstellt, muss aber i.a. manuell nachbearbeitet werden. Solange dafür noch keine Benutzerschnittstelle implementiert ist, muss dies direkt in der Konfigurationsdatei erfolgen.
+Die Konfiguration eines Stellwerks legt die Zuordnung von Einfahrten/Ausfahrten, Bahnsteigen, Sektoren, Bahnhöfen und Strecken sowie einige weitere Einstellungen fest.
+Die Konfiguration wird beim ersten Start eines Stellwerks (wenn vorhanden) aus einer im Programmpaket enthaltenen Vorlage übernommen oder sonst mit einer Reihe von Algorithmen automatisch erstellt. 
+Die automatische Konfiguration reicht in den meisten Fällen für den Spielbetrieb aus.
+In einigen Stellwerken, um kleinere Mängel auszubügeln, oder um eigene Präferenzen umzusetzen, muss die Konfiguration aber manuell nachbearbeitet werden. 
+Solange dafür noch Dialogfenster implementiert ist, muss dies direkt in der Konfigurationsdatei erfolgen.
 
 # Name, Speicherort und Format
 
-Die Konfigurationsdateien befinden sich per Voreinstellung im Homeverzeichnis des Users.
+Die Konfigurationsdateien werden per Voreinstellung im Homeverzeichnis des Users erstellt.
 Ein anderes Verzeichnis kann über eine Kommandozeilenoption gewählt werden.
-Der Dateinamen setzt sich aus der Stellwerk-ID und der Endung `json` zusammen.
-Das Beispiel unten zeigt die Datei `812.json`.
 
+Beispiele von Konfigurationsdateien sind im [config-Ordner](topological-state/stskit/tree/master/stskit/config) des stskit enthalten.
+Da die Dokumentation auf dieser Seite möglicherweise nicht aktuell ist, empfiehlt es sich zusätzlich, die Vorlagen oder automatisch erzeugte Konfigurationen zu studieren.
+Konfigurationsdateien zu weiteren Stellwerken können dem Autor zugeschickt oder via Pull-Request angeboten werden.
+
+Der Name einer Konfigurationsdatei setzt sich aus der Stellwerk-ID und der Endung `json` zusammen.
+Das Beispiel unten zeigt die Datei `812.json`.
 Der Inhalt der Konfigurationsdateien ist im [JSON-Format](https://de.wikipedia.org/wiki/JavaScript_Object_Notation).
 Er gliedert sich in die im weiteren beschriebenen Abschnitte.
 
