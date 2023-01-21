@@ -9,7 +9,7 @@ Solange dafür noch Dialogfenster implementiert ist, muss dies direkt in der Kon
 Die Konfigurationsdateien werden per Voreinstellung im Homeverzeichnis des Users erstellt.
 Ein anderes Verzeichnis kann über eine Kommandozeilenoption gewählt werden.
 
-Beispiele von Konfigurationsdateien sind im [config-Ordner](topological-state/stskit/tree/master/stskit/config) des stskit enthalten.
+Beispiele von Konfigurationsdateien sind im [config-Ordner](../tree/master/stskit/config) des stskit enthalten.
 Da die Dokumentation auf dieser Seite möglicherweise nicht aktuell ist, empfiehlt es sich zusätzlich, die Vorlagen oder automatisch erzeugte Konfigurationen zu studieren.
 Konfigurationsdateien zu weiteren Stellwerken können dem Autor zugeschickt oder via Pull-Request angeboten werden.
 
