@@ -1,18 +1,18 @@
-# sts-kit / sts-charts
+# STSkit / STSdispo
 
 ![github-social-abstract](https://user-images.githubusercontent.com/51272421/209990308-0e1f7472-0f08-4e87-982a-f4a749d7bf4d.png)
 
 ## English
 
-_stskit_ provides graphical data analysis tools such as graphical timetable, track allocation and connection matrix
+_STSkit_ provides graphical data analysis tools such as graphical timetable, track allocation and connection matrix
 that help you to play [Stellwerksim](https://www.stellwerksim.de) more efficiently.
 [Stellwerksim](https://www.stellwerksim.de) is a collaborative online railroad traffic controller simulation game.
 
-_stskit_ also implements a plugin client interface in Python that you can use in your own plugin development.
+_STSkit_ also implements a plugin client interface in Python that you can use in your own plugin development.
 
 ### Main features
 
-The main program _sts-charts_ features the following visual components:
+The main program _STSdispo_ features the following graphical modules:
 
 - Graphical and textual timetables
 - Track allocation diagram
@@ -23,23 +23,24 @@ The main program _sts-charts_ features the following visual components:
 
 The project lays a focus on analyzing original schedule data, effective run times and (as low as possible) user configuration to visualize important data for efficient train disposition.
 
-The plugin client interface exposes the complete Stellwerksim plugin interface in a Python object structure. All client-server communication is asynchronous, based on the [trio](https://trio.readthedocs.io/en/stable/index.html) library.
+The plugin client interface exposes the complete [Stellwerksim plugin interface](https://doku.stellwerksim.de/doku.php?id=stellwerksim:plugins:spezifikation) in a Python object structure. All client-server communication is asynchronous, based on the [trio](https://trio.readthedocs.io/en/stable/index.html) library.
 
 Like Stellwerksim, the user interface and documentation are in German.
 
 ## Deutsch
 
-_stskit_ bietet grafische Darstellungen wie Bildfahrplan, Gleisbelegung und Anschlussmatrix zu [Stellwerksim](https://www.stellwerksim.de).
-[Stellwerksim](https://www.stellwerksim.de) ist ein online Stellwerksimulatorspiel.
-_stskit_ liest die Live-Daten des laufenden Spiels aus und wertet sie grafisch aus, um dich bei der Disposition bestmöglich zu unterstützen.
+[Stellwerksim](https://www.stellwerksim.de) ist ein kollaboratives, Online-Stellwerksimulatorspiel.
+Das _STSkit_-Paket enthält verschiedene Plugins zu [Stellwerksim](https://www.stellwerksim.de), die dich beim Spiel unterstützen.
+Das Hauptprogramm _STSdispo_ bietet eine Reihe von grafischen Werkzeugen wie Bildfahrplan, Gleisbelegung und Anschlussmatrix.
+Es liest die Live-Daten des laufenden Spiels aus, stellt sie grafisch dar, und unterstützt dich bei der Disposition.
 
-_stskit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in Python, die du auch in eigenen Projekten verwenden kannst.
+_STSkit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in Python, die du auch in eigenen Projekten verwenden kannst.
 
 
 ### Hauptmerkmale
 
-- Grafische und textuelle Fahrpläne
-  - Automatische Verspätungsprognose entlang der Zugketten
+- Grafische und tabellarische Fahrpläne
+  - Automatische Verspätungsprognose entlang der Zugketten mit Berücksichtigung der verschiedenen Betriebsvorgänge.
   - Korrekturmöglichkeiten und Erfassung von Abhängigkeiten (Anschlüsse, Kreuzungen, Überholungen)
 - Gleisbelegungsplan
   - Warnung vor Gleis- und Sektorkonflikten
@@ -57,7 +58,7 @@ Verspätungen werden entlang der Zugketten hochgerechnet und können vom Fdl kor
 
 ### Entwicklungsstand
 
-In der aktuellen Version leistet mir _stskit_ jeweils wertvolle Dienste beim Spielen von Stellwerksim.
+In der aktuellen Version leistet mir _STSdispo_ bereits wertvolle Dienste beim Spielen von Stellwerksim.
 Das Programm hat allerdings noch einige Mängel, speziell was die Anwenderfreundlichkeit betrifft.
 Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, Konfigurationsdateien von Hand zu bearbeiten.
 Ich hoffe trotzdem, dass das Programm für die einen oder anderen nützlich ist und bitte um Nachsicht und Geduld, wenn nicht alles reibungslos funktioniert.
@@ -77,5 +78,5 @@ Wünsche in den [Discussions](https://github.com/topological-state/stskit/discus
 
 #### Mitarbeit
 
-* Erfahrene Python-, Matplotlib- und Qt-Entwickler dürfen sich gerne melden.
+* Erfahrene Python-, Matplotlib- und Qt-Entwickler dürfen gerne beitragen.
 * Hosting von ausführbaren Programmdateien.
