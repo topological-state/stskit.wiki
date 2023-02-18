@@ -83,10 +83,10 @@ Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
 
 ### Windows 10
 
-[zip-file, windows 10, 2023-01-04](https://www.muntwiler.net/nextcloud/index.php/s/9ta2p7nmKR8Cgao)
+[zip-file, windows 10, 45 MB, 2023-02-18](https://www.muntwiler.net/nextcloud/index.php/s/rD9syDBmHyrZL8B)
 
-    SHA256: 7f7368ff29fe142907d7a2776c25923038f92127c271ba904ccc1d991021c8d2
-    MD5: 7b7023b4e3cc313af2f1ca565b6180f0
+    SHA256: 6384913462eded3d63d4e0d1a6809545b630945a1e626c5578d614b3705dd928
+    MD5: 30f577d2aab1b476b5f3bfcad74a94f8
 
 
 ## Schritt 2: Stellwerksim und STSdispo starten
