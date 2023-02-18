@@ -2,7 +2,7 @@ English text below.
 
 # Allgemeines
 
-_stskit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a. Linux, Windows, MacOS). Das Programm wird auf eine der folgenden Weisen installiert und ausgeführt:
+_STSkit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a. Linux, Windows, MacOS). Das Programm wird auf eine der folgenden Weisen installiert und ausgeführt:
 
 - Quelltext mit Python-Installation. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
 - Ausführbare Programmdatei für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Neue Versionen werden nur sporadisch bereitgestellt.
@@ -10,7 +10,7 @@ _stskit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a
 
 # Python-Installation
 
-Die empfohlene Python-Version ist 3.10. stskit ist kompatibel mit Python 3.8 und neuer.
+Die empfohlene Python-Version ist 3.10. STSkit ist kompatibel mit Python 3.8 und neuer.
 
 ## Schritt 1: Miniconda installieren
 
@@ -22,7 +22,7 @@ Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen
 
 Erstelle eine neue Umgebung für sts:
 
-    conda create -q --yes -n sts "python>=3.9" pip matplotlib numpy pandas pyqt
+    conda create -q --yes -n sts "python=3.10" pip matplotlib numpy pyqt
 
 Aktiviere die Umgebung:
 
@@ -33,41 +33,41 @@ Installiere weitere Pakete:
     pip install trio qtrio untangle networkx
 
 
-## Schritt 3: stskit installieren
+## Schritt 3: STSkit installieren
 
-Lade den stskit Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) aus dem GitHub repository herunter und entpacke ihn in ein Zielverzeichnis deiner Wahl.
+Lade den STSkit Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) aus dem GitHub repository herunter und entpacke ihn in ein Zielverzeichnis deiner Wahl.
 
 Anwender, die mit `git` vertraut sind, können das Repository stattdessen mit `git` klonen.
 
 
-## Schritt 4: Stellwerksim und sts-chart starten
+## Schritt 4: Stellwerksim und STSdispo starten
 
-Starte ein Stellwerk mit Stellwerksim, bevor du sts-chart startest.
+Starte ein Stellwerk mit Stellwerksim, bevor du STSdispo startest.
 
-Öffne ein Terminal oder den Anaconda Prompt auf Windows und gib folgende Befehle ein. `stskit-directory` sollte das Verzeichnis sein, das die Datei `stscharts.py` enthält:
+Öffne ein Terminal oder den Anaconda Prompt auf Windows und gib folgende Befehle ein. `stskit-directory` sollte das Verzeichnis sein, das die Datei `stsdispo.py` enthält:
 
     conda activate sts
     cd stskit-directory
-    python stscharts.py
+    python stsdispo.py
 
-Das Hauptfenster von sts-charts öffnet und verbindet sich mit dem laufenden Stellwerk. Um sts-charts zu beenden, schliesse das Hauptfenster.
+Das Hauptfenster von STSdispo öffnet und verbindet sich mit dem laufenden Stellwerk. Um STSdispo zu beenden, schliesse das Hauptfenster.
 
 
 ## Schritt 5 (optional): Script erstellen
 
-Um das Programm mittels Doppelklick zu starten, kann eine Batch-Datei, z.b. `stscharts.bat`, mit folgendem Inhalt erstellt werden.
+Um das Programm mittels Doppelklick zu starten, kann eine Batch-Datei, z.b. `stsdispo.bat`, mit folgendem Inhalt erstellt werden.
 Hierbei muss ggf. in der vierten Zeile der Pfad zur Miniconda3-Installation korrigiert werden.
 Miniconda3 kann systemweit oder nur für einen User installiert worden sein.
 Im letzteren Fall befindet es sich unter `C:\Users\{username}\miniconda3`.
 
     @echo OFF
-    rem stscharts starten
+    rem STSdispo starten
     rem hier den Pfad zur Miniconda-Installation angeben
     set CONDAPATH=C:\ProgramData\Miniconda3
     set ENVNAME=sts
     set ENVPATH=%CONDAPATH%\envs\%ENVNAME%
     call  %CONDAPATH%\Scripts\activate.bat %ENVPATH%
-    python stscharts.py
+    python stsdispo.py
 
 
 [Codebeispiel basiert auf https://gist.github.com/maximlt/531419545b039fa33f8845e5bc92edd6 ]
@@ -89,23 +89,23 @@ Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
     MD5: 7b7023b4e3cc313af2f1ca565b6180f0
 
 
-## Schritt 2: Stellwerksim und sts-chart starten
+## Schritt 2: Stellwerksim und STSdispo starten
 
 Starte ein Stellwerk im Stellwerksim.
 
-Starte das Programm stscharts.exe.
+Starte das Programm stsdispo.exe.
 
 
 
 # Kommandozeilen-Optionen
 
-Ohne Angabe verbindet sich sts-chart mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
+Ohne Angabe verbindet sich STSdispo mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
 
-    python stscharts.py --host other-host --port 12345
+    python stsdispo.py --host other-host --port 12345
 
-Wenn Fehler auftreten, erstellt stskit eine Protokolldatei `stskit.log` im aktuellen Verzeichnis. Für mehr Details kann ein niedriger Log Level (WARNING, INFO or DEBUG) eingestellt werden. Ausserdem kann der Name der Protokolldatei angegeben werden:
+Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im aktuellen Verzeichnis. Für mehr Details kann ein niedriger Log Level (WARNING, INFO or DEBUG) eingestellt werden. Ausserdem kann der Name der Protokolldatei angegeben werden:
 
-    python stscharts.py --log-level DEBUG --log-file mylog.log
+    python stsdispo.py --log-level DEBUG --log-file mylog.log
 
 
 
@@ -126,7 +126,7 @@ Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
 Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts "python>=3.9" pip matplotlib numpy pandas pyqt
+    conda create -q --yes -n sts "python=3.10" pip matplotlib numpy pyqt
 
 Activate the new environment.
 
@@ -138,27 +138,27 @@ Install additional required packages from PyPI.
 
 ## Step 3: Installing stskit
 
-Download the stskit source code from the github repository, master branch. Users familiar with `git` may choose to clone the repository, else just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of your choice.
+Download the STSkit source code from the github repository, master branch. Users familiar with `git` may choose to clone the repository, else just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of your choice.
 
-## Step 4: Running sts-charts
+## Step 4: Running STSdispo
 
-_sts-charts_ is the main program contained in stskit. Start Stellwerksim and open a stellwerk before starting sts-charts.
+_STSdispo_ is the main program contained in STSkit. Start Stellwerksim and open a stellwerk before starting STSdispo.
 
-Open a terminal (or Anaconda prompt on Windows). Enter the following commands, replacing `stskit-directory` by the directory that contains `stscharts.py`.
+Open a terminal (or Anaconda prompt on Windows). Enter the following commands, replacing `stskit-directory` by the directory that contains `stsdispo.py`.
 
     conda activate sts
     cd stskit-directory
-    python stscharts.py
+    python stsdispo.py
 
-sts-charts will open its main window and connect to the locally running stellwerk. To terminate sts-charts, close the main window.
+STSdispo will open its main window and connect to the locally running stellwerk. To terminate STSdispo, close the main window.
 
 
 # Command Line Options
 
-By default, sts-charts connects to the running stellwerk on the local host. To specify another host and/or port:
+By default, STSdispo connects to the running stellwerk on the local host. To specify another host and/or port:
 
-    python stscharts.py --host other-host --port 12345
+    python stsdispo.py --host other-host --port 12345
 
 By default, a log file `stskit.log` will be produced if errors are encountered. More verbose output can be generated by specifying a lower log level (WARNING, INFO or DEBUG). Example:
 
-    python stscharts.py --log-level DEBUG --log-file mylog.log
+    python stsdispo.py --log-level DEBUG --log-file mylog.log
