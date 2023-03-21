@@ -1,4 +1,4 @@
-English text below.
+English text [[below|installation#installing-python]].
 
 # Allgemeines
 
@@ -10,7 +10,7 @@ _STSkit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a
 
 # Python-Installation
 
-Die empfohlene Python-Version ist 3.10. STSkit ist kompatibel mit Python 3.8 und neuer.
+Die empfohlene Python-Version ist 3.10. STSkit ist kompatibel mit Python 3.8-3.10.
 
 ## Schritt 1: Miniconda installieren
 
