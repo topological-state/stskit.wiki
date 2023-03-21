@@ -77,24 +77,14 @@ Im letzteren Fall befindet es sich unter `C:\Users\{username}\miniconda3`.
 
 ## Schritt 1: Programmdatei herunterladen
 
-Ausführbare Programmdateien für Windows 10 werden sobald verfügbar hier angekündigt.
-
-Lade die Zip-Datei herunter und entpacke sie in ein Verzeichnis deiner Wahl.
-
-### Windows 10
-
-[zip-file, windows 10, 45 MB, 2023-02-18](https://www.muntwiler.net/nextcloud/index.php/s/rD9syDBmHyrZL8B)
-
-    SHA256: 6384913462eded3d63d4e0d1a6809545b630945a1e626c5578d614b3705dd928
-    MD5: 30f577d2aab1b476b5f3bfcad74a94f8
+Ausführbare Programmdateien für Windows 10 werden unter [Releases](https://github.com/topological-state/stskit/releases) veröffentlicht.
+Lade die Zip-Datei `stsdispo.zip` herunter und entpacke sie in ein Verzeichnis deiner Wahl.
 
 
 ## Schritt 2: Stellwerksim und STSdispo starten
 
-Starte ein Stellwerk im Stellwerksim.
-
-Starte das Programm stsdispo.exe.
-
+1. Starte ein Stellwerk im Stellwerksim.
+1. Starte das Programm `stsdispo.exe`.
 
 
 # Kommandozeilen-Optionen
