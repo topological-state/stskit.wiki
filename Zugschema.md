@@ -25,9 +25,10 @@ Dazu wurden die diversen Zuggattungen in die folgenden Kategorien unterteilt:
 | O | Sonderzug, Bauzug, Sonderprofilzug |
 | R | Rangierverkehr |
 
-Die Kategorien werden entweder nach Gattungsname (in den meisten Regionen) und/oder nach Zugnummer (Schweiz, Italien, Grossbritannien) zugeteilt. Die Abbildung unten zeigt als Beispiel das Zugschema von Frankreich.
+Die Kategorien werden entweder nach Gattungsname (in den meisten Regionen) und/oder nach Zugnummer (Schweiz, Italien, Grossbritannien) zugeteilt. Die Abbildungen unten zeigen als Beispiele die Zugschemas von Frankreich und der Schweiz.
 
 ![zugschema frankreich](https://github.com/topological-state/stskit/assets/51272421/e0d61c69-16e8-4855-bf7e-b3d75e71e0a6)
+![zugschema schweiz](https://github.com/topological-state/stskit/assets/51272421/08cf54b6-e809-4703-8656-eb7710524f9e)
 
 Die Vorlagen befinden sich im Ordner `stskit/config`.
 Ihr Dateiname lautet `zugschema.name.json`, wobei der Name beliebig sein kann.
