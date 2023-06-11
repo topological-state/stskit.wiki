@@ -10,20 +10,22 @@ Die Einträge können hier nicht bearbeitet werden.
 Die vorgegebenen Zugschemas teilen die Zuggattungen in 10 Kategorien ein, die mit unterschiedlichen Farben markiert werden.
 Bei der Erstellung der Schemas wurde so gut wie möglich auf eine einheitliche Farbgebung in allen Regionen geachtet,
 so dass z.B. ein Fernverkehrszug in allen Regionen orange dargestellt wird.
-Dazu wurden die diversen Zuggattungen in die folgenden Kategorien unterteilt:
+Bei der Farbzuteilung wurde darauf geachtet, dass Personenzüge gut von Güterzügen unterschieden werden können,
+und dass Hochgeschwindigkeitszüge sowie Sonderprofilzüge speziell markiert werden.
+Die folgende Tabelle erläutert das Farbkonzept.
 
-| Kürzel | Beschreibung |
-|:---:|:---|
-| X | Hochgeschwindigkeitszug, internationaler Schnellzug |
-| F | Fernverkehrszug |
-| N | Nahverkehr |
-| S | S-Bahn |
-| G | Güterzug |
-| E | Schneller Güterzug, Post |
-| K | Kombiverkehr, Container, RoLa |
-| D | Dienstzug, Leerfahrt, Lokzug |
-| O | Sonderzug, Bauzug, Sonderprofilzug |
-| R | Rangierverkehr |
+| Kürzel | Beschreibung | Farbe |
+|:---:|:---|:---:|
+| X | Hochgeschwindigkeitszug, internationaler Schnellzug | rot |
+| F | Fernverkehrszug | orange |
+| N | Nahverkehr | olivgrün |
+| S | S-Bahn | braun |
+| G | Güterzug | blau |
+| E | Schneller Güterzug, Post | hellblau |
+| K | Kombiverkehr, Container, RoLa | violett |
+| D | Dienstzug, Leerfahrt, Lokzug | grün |
+| O | Sonderzug, Bauzug, Sonderprofilzug | rosa |
+| R | Rangierverkehr | grau |
 
 Die Kategorien werden entweder nach Gattungsname (in den meisten Regionen) und/oder nach Zugnummer (Schweiz, Italien, Grossbritannien) zugeteilt. Die Abbildungen unten zeigen als Beispiele die Zugschemas von Frankreich und der Schweiz.
 
