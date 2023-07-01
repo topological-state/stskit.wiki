@@ -25,7 +25,7 @@ Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen
 
 Erstelle eine neue Umgebung für sts:
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy pyqt
+    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt
 
 Aktiviere die Umgebung:
 
@@ -119,7 +119,7 @@ Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
 Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy pyqt
+    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt
 
 Activate the new environment.
 
