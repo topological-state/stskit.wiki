@@ -1,5 +1,3 @@
-# Häufige Fragen und Probleme
-
 ## Mysteriöse Abstürze und Fahrplanprobleme in Stellwerken mit Nummernwechseln
 
 **Wichtig!** Stskit benötigt das Wort "Gleis" in der Spalte "nach", um zu erkennen, dass ein Zug die Nummer wechselt und nicht ausfährt. Der Grund dafür ist, dass es in einigen Stellwerken Gleise und Anschlüsse gibt, die den gleichen Namen tragen. Siehe z.B. Issue [#132](https://github.com/topological-state/stskit/issues/132#issue-2245263699) oder [#130](https://github.com/topological-state/stskit/issues/130#issue-2078624002).
