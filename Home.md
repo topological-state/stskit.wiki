@@ -66,8 +66,8 @@ Ich hoffe trotzdem, dass das Programm für die einen oder anderen nützlich ist 
 Als Alleinentwickler kann ich leider keine Garantien abgeben und nicht auf alle individuellen Problemfälle eingehen.
 Helft euch bitte auch untereinander, in den [Discussions](https://github.com/topological-state/stskit/discussions), 
 im [STS-Forum](https://www.stellwerksim.de/forum/viewforum.php?f=96) oder im STS-Chat.
-Offensichtliche Fehler könnt ihr unter [Issues](https://github.com/topological-state/stskit/issues) melden,
-Wünsche in den [Discussions](https://github.com/topological-state/stskit/discussions).
+Offensichtliche Fehler könnt ihr unter [Issues](https://github.com/topological-state/stskit/issues) melden, 
+Wünsche und Nomenklaturprobleme (ich arbeite nicht bei der Bahn und kenne nicht alle Begriffe) in den [Discussions](https://github.com/topological-state/stskit/discussions).
 
 
 #### Hauptsächliche Mängel
