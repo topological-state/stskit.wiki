@@ -25,7 +25,7 @@ Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen
 
 Erstelle eine neue Umgebung für sts:
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt
+    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt networkx netgraph
 
 Aktiviere die Umgebung:
 
@@ -33,7 +33,7 @@ Aktiviere die Umgebung:
 
 Installiere weitere Pakete:
 
-    pip install trio qtrio untangle networkx
+    pip install trio qtrio untangle
 
 
 ## Schritt 3: STSkit installieren
@@ -119,7 +119,7 @@ Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
 Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt
+    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt networkx netgraph
 
 Activate the new environment.
 
@@ -127,7 +127,7 @@ Activate the new environment.
 
 Install additional required packages from PyPI.
 
-    pip install trio qtrio untangle networkx
+    pip install trio qtrio untangle
 
 ## Step 3: Installing stskit
 
