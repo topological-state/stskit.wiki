@@ -11,9 +11,9 @@ Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
 # Python-Installation
 
-Die empfohlene Python-Version ist 3.9. STSkit ist kompatibel mit Python 3.8-3.10.
+Die empfohlene Python-Version ist 3.10. STSkit ist kompatibel mit Python 3.8-3.10.
 
-> Hinweis: In Python 3.11 gibt es gegenwärtig ein Problem mit der Matplotlib-Library. Es sollte deshalb nicht eingesetzt werden. Die untenstehende Anleitung legt die Version auf 3.9 fest.
+> Hinweis: In Python 3.11 gibt es gegenwärtig ein Problem mit der Matplotlib-Library. Es sollte deshalb nicht eingesetzt werden. Die untenstehende Anleitung legt die Version auf 3.10 fest.
 
 ## Schritt 1: Miniconda installieren
 
@@ -25,7 +25,7 @@ Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen
 
 Erstelle eine neue Umgebung für sts:
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt networkx netgraph
+    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt networkx netgraph
 
 Aktiviere die Umgebung:
 
@@ -104,7 +104,7 @@ Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im akt
 
 # Installing Python
 
-At this time, the recommended Python version is 3.9. However, stskit is compatible with 3.8-3.10. 3.11 should not be used at this time.
+At this time, the recommended Python version is 3.10. However, stskit is compatible with 3.8-3.10. 3.11 should not be used at this time.
 
 The following instructions are based on the recommended [Miniconda distribution](https://docs.conda.io/en/latest/miniconda.html). Conda tries to ensure that the versions of installed packages are compatible. Furthermore, it allows you to create separate environments for different applications, which can help to avoid version conflicts. However, other distributions including the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well.
 
@@ -119,7 +119,7 @@ Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
 Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts python=3.9 pip matplotlib=3.5 numpy scipy pyqt networkx netgraph
+    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt networkx netgraph
 
 Activate the new environment.
 
