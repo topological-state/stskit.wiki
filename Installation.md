@@ -25,7 +25,7 @@ Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen
 
 Erstelle eine neue Umgebung für sts:
 
-    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt networkx netgraph
+    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt jsonschema networkx netgraph
 
 Aktiviere die Umgebung:
 
@@ -119,7 +119,7 @@ Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
 
 Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt networkx netgraph
+    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt jsonschema networkx netgraph
 
 Activate the new environment.
 
