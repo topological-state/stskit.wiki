@@ -29,7 +29,7 @@ Andere Paketmanager (conda, pip) können verwendet werden, werden aber hier nich
 
 Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/version2.zip) aus dem GitHub-Repository herunterladen und in ein Zielverzeichnis deiner Wahl entpacken.
 
-Anwender, die mit `git` vertraut sind, können das Repository klonen:
+Anwender, die mit `git` vertraut sind, können alternativ das Repository klonen:
 
 ```
 git clone -b version2 https://github.com/topological-state/stskit.git
