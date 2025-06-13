@@ -5,15 +5,15 @@ English text [[below|installation#installing-python]].
 _STSkit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a. Linux, Windows, MacOS). 
 Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
-1. Quelltext mit [[Python-Installation|installation#python-installation]]. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
+1. [[Quelltext|installation#Quelltext]]. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
 2. [[Ausführbare Programmdatei|installation#ausführbare-programmdatei]] für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Die Programmversion ist oft etwas älter, da neue Versionen nur sporadisch veröffentlicht werden. Der Programmstart dauert etwas länger als bei der Quelltext-Variante.
 
+> STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
-# Python-Installation
+
+# Quelltext
 
 Die folgende Anleitung gilt für STSdispo Version 2 (Repository-Branch _version2_).
-
-> STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
 Die empfohlene Python-Version ist 3.12. STSkit ist kompatibel mit Python 3.10-3.12.
 Zur Installation wird uv verwendet.
@@ -21,7 +21,7 @@ Zur Installation wird uv verwendet.
 
 ## Schritt 1: uv installieren
 
-Passenden uv Installer von https://docs.astral.sh/ herunterladen und starten.
+Passenden uv Installer von https://docs.astral.sh/uv/ herunterladen und starten.
 Andere Paketmanager (conda, pip) können verwendet werden, werden aber hier nicht beschrieben.
 
 
@@ -85,13 +85,13 @@ Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im akt
 ```
 
 
-# Installing Python
+# Installation from Source Code
 
 The following instructions apply to version 2 of STSdispo (`version2` branch in the repo).
 The recommended Python version is 3.12. stskit is compatible with 3.10-3.12.
 
 The following instructions are based on the recommended [uv package manager](https://docs.astral.sh/uv/). 
-uv tries to ensure that the versions of installed packages are compatible. 
+uv is a smar package manager that reduces the number of installation steps to a minimum. 
 Other package managers (conda, pip) or the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well but will not be covered here.
 
 
