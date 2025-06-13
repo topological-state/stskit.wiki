@@ -11,76 +11,56 @@ Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
 # Python-Installation
 
-Die empfohlene Python-Version ist 3.10. STSkit ist kompatibel mit Python 3.8-3.10.
+Die folgende Anleitung gilt für STSdispo Version 2 (Repository-Branch _version2_).
 
-> Hinweis: In Python 3.11 gibt es gegenwärtig ein Problem mit der Matplotlib-Library. Es sollte deshalb nicht eingesetzt werden. Die untenstehende Anleitung legt die Version auf 3.10 fest.
+> STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
-## Schritt 1: Miniconda installieren
-
-Passenden Miniconda3 Installer von https://conda.io/miniconda.html herunterladen und installieren, z.B. latest Miniconda3 Windows 64-bit.
-
-## Schritt 2: Notwendige Pakete installieren
-
-Öffne ein Terminal (Linux, Mac) bzw. den Anaconda prompt (Windows).
-
-Erstelle eine neue Umgebung für sts:
-
-    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt jsonschema networkx netgraph
-
-Aktiviere die Umgebung:
-
-    conda activate sts
-
-Installiere weitere Pakete:
-
-    pip install trio qtrio untangle
+Die empfohlene Python-Version ist 3.12. STSkit ist kompatibel mit Python 3.10-3.12.
+Zur Installation wird uv verwendet.
 
 
-## Schritt 3: STSkit installieren
+## Schritt 1: uv installieren
 
-Lade den STSkit Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) aus dem GitHub repository herunter und entpacke ihn in ein Zielverzeichnis deiner Wahl.
-
-Anwender, die mit `git` vertraut sind, können das Repository stattdessen mit `git` klonen.
-
-
-## Schritt 4: Stellwerksim und STSdispo starten
-
-Starte ein Stellwerk mit Stellwerksim, bevor du STSdispo startest.
-
-Öffne ein Terminal oder den Anaconda Prompt auf Windows und gib folgende Befehle ein. `stskit-directory` sollte das Verzeichnis sein, das die Datei `stsdispo.py` enthält:
-
-    conda activate sts
-    cd stskit-directory
-    python stsdispo.py
-
-Das Hauptfenster von STSdispo öffnet und verbindet sich mit dem laufenden Stellwerk. Um STSdispo zu beenden, schliesse das Hauptfenster.
+Passenden uv Installer von https://docs.astral.sh/ herunterladen und starten.
+Andere Paketmanager (conda, pip) können verwendet werden, werden aber hier nicht beschrieben.
 
 
-## Schritt 5 (optional): Script erstellen
+## Schritt 2: STSkit herunterladen
 
-Um das Programm mittels Doppelklick zu starten, kann eine Batch-Datei, z.b. `stsdispo.bat`, mit folgendem Inhalt erstellt werden.
-Hierbei muss ggf. in der vierten Zeile der Pfad zur Miniconda3-Installation korrigiert werden.
-Miniconda3 kann systemweit oder nur für einen User installiert worden sein.
-Im letzteren Fall befindet es sich unter `C:\Users\{username}\miniconda3`.
+Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/version2.zip) aus dem GitHub-Repository herunterladen und in ein Zielverzeichnis deiner Wahl entpacken.
 
-    @echo OFF
-    rem STSdispo starten
-    rem hier den Pfad zur Miniconda-Installation angeben
-    set CONDAPATH=C:\ProgramData\Miniconda3
-    set ENVNAME=sts
-    set ENVPATH=%CONDAPATH%\envs\%ENVNAME%
-    call  %CONDAPATH%\Scripts\activate.bat %ENVPATH%
-    python stsdispo.py
+Anwender, die mit `git` vertraut sind, können das Repository klonen:
+
+```
+git clone -b version2 https://github.com/topological-state/stskit.git
+```
 
 
-[Codebeispiel basiert auf https://gist.github.com/maximlt/531419545b039fa33f8845e5bc92edd6 ]
+## Schritt 3: Stellwerksim starten
+
+Stellwerksim mit einem beliebigen Stellwerk starten.
+
+
+## Schritt 4: STSdispo starten
+
+Terminal (bzw. Powershell auf Windows) öffnen und ins oben angelegte stskit-Verzeichnis wechseln. 
+Das Verzeichnis muss die Datei `pyproject.toml` enthalten.
+
+```
+uv run stsdispo.py
+```
+
+uv lädt die notwendigen Python-Pakte herunter und startet das Programm.
+Das Hauptfenster von STSdispo öffnet und verbindet sich mit dem laufenden Stellwerk.
+
+Nach der ersten Installation sind zum Starten nur die Schritte 3-4 nötig.
 
 
 # Ausführbare Programmdatei
 
 ## Schritt 1: Programmdatei herunterladen
 
-Ausführbare Programmdateien für Windows 10 werden unter [Releases](https://github.com/topological-state/stskit/releases) veröffentlicht.
+Ausführbare Programmdateien für Windows werden unter [Releases](https://github.com/topological-state/stskit/releases) veröffentlicht.
 Lade die Zip-Datei `stsdispo.zip` herunter und entpacke sie in ein Verzeichnis deiner Wahl.
 
 
@@ -92,56 +72,49 @@ Lade die Zip-Datei `stsdispo.zip` herunter und entpacke sie in ein Verzeichnis d
 
 # Kommandozeilen-Optionen
 
-Ohne Angabe verbindet sich STSdispo mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, lautet der Befehl:
+Ohne Angabe verbindet sich STSdispo mit dem laufenden Stellwerk auf dem gleichen Rechner. Wenn der Simulator auf einem anderen Rechner im gleichen Netzwerk oder auf einem anderen Port läuft, können die folgenden Optionen angegeben werden:
 
-    python stsdispo.py --host other-host --port 12345
+```
+--host other-host --port 12345
+```
 
 Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im aktuellen Verzeichnis. Für mehr Details kann ein niedriger Log Level (WARNING, INFO or DEBUG) eingestellt werden. Ausserdem kann der Name der Protokolldatei angegeben werden:
 
-    python stsdispo.py --log-level DEBUG --log-file mylog.log
-
+```
+--log-level DEBUG --log-file mylog.log
+```
 
 
 # Installing Python
 
-At this time, the recommended Python version is 3.10. However, stskit is compatible with 3.8-3.10. 3.11 should not be used at this time.
+The following instructions apply to version 2 of STSdispo (`version2` branch in the repo).
+The recommended Python version is 3.12. stskit is compatible with 3.10-3.12.
 
-The following instructions are based on the recommended [Miniconda distribution](https://docs.conda.io/en/latest/miniconda.html). Conda tries to ensure that the versions of installed packages are compatible. Furthermore, it allows you to create separate environments for different applications, which can help to avoid version conflicts. However, other distributions including the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well.
-
-## Step 1: Installing Miniconda
-
-Install Miniconda3 according to [their installation instructions](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
+The following instructions are based on the recommended [uv package manager](https://docs.astral.sh/uv/). 
+uv tries to ensure that the versions of installed packages are compatible. 
+Other package managers (conda, pip) or the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well but will not be covered here.
 
 
-## Step 2: Installing required packages
+## Step 1: Installing uv
 
-Open a Terminal (Linux, Mac) or the Anaconda prompt (Windows).
+Install uv according to [their installation instructions](https://docs.astral.sh/uv/).
 
-Set up a new environment for stskit. Here, `sts` is the name of the Conda environment - you may choose a different one.
 
-    conda create -q --yes -n sts -c conda-forge python=3.10 pip matplotlib numpy scipy pyqt jsonschema networkx netgraph
+## Step 2: Installing stskit
 
-Activate the new environment.
+Download the STSkit source code from the Github repository, version2 branch. Users familiar with `git` may choose to clone the repository, all others should just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of their choice.
 
-    conda activate sts
+## Step 3: Running Stellwerksim
 
-Install additional required packages from PyPI.
-
-    pip install trio qtrio untangle
-
-## Step 3: Installing stskit
-
-Download the STSkit source code from the github repository, master branch. Users familiar with `git` may choose to clone the repository, else just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of your choice.
+Start a Stellwerk of your choice.
 
 ## Step 4: Running STSdispo
 
-_STSdispo_ is the main program contained in STSkit. Start Stellwerksim and open a stellwerk before starting STSdispo.
+Open a terminal (or Powershell on Windows) and switch to the directory that contains `pyproject.toml`. Then run STSdispo:
 
-Open a terminal (or Anaconda prompt on Windows). Enter the following commands, replacing `stskit-directory` by the directory that contains `stsdispo.py`.
-
-    conda activate sts
-    cd stskit-directory
-    python stsdispo.py
+```
+uv run stsdispo.py
+```
 
 STSdispo will open its main window and connect to the locally running stellwerk. To terminate STSdispo, close the main window.
 
@@ -150,8 +123,12 @@ STSdispo will open its main window and connect to the locally running stellwerk.
 
 By default, STSdispo connects to the running stellwerk on the local host. To specify another host and/or port:
 
-    python stsdispo.py --host other-host --port 12345
+```
+--host other-host --port 12345
+```
 
 By default, a log file `stskit.log` will be produced if errors are encountered. More verbose output can be generated by specifying a lower log level (WARNING, INFO or DEBUG). Example:
 
-    python stsdispo.py --log-level DEBUG --log-file mylog.log
+```
+--log-level DEBUG --log-file mylog.log
+```
