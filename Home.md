@@ -30,6 +30,7 @@ The main program _STSdispo_ features the following graphical modules:
 - Track allocation diagram
 - Entrance/Exit tables
 - Connection matrix
+- Shunting table
 - Event ticker
 - Network graph (experimental)
 
