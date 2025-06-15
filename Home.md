@@ -1,3 +1,15 @@
+# Neue Version!
+
+Der Quelltext der neuen Version 2 ist ab jetzt im master-Branch verfügbar.
+Die Installation wurde vereinfacht, siehe Installationsseite.
+Ausführbare Pakete für Windows sind noch in Arbeit.
+Die Dokumentation auf diesen Seiten wird ebenso demnächst angepasst.
+
+Hinweis: Die neue Version benutzt ein anderes Konfigurationsschema!
+Die alten Dateien werden stillschweigend auf das neue Schema konvertiert.
+Es wird empfohlen, die alten Dateien vorher zu sichern, wenn ihr sie manuell bearbeitet habt.
+
+
 # STSkit / STSdispo
 
 ![github-social-abstract](https://user-images.githubusercontent.com/51272421/209990308-0e1f7472-0f08-4e87-982a-f4a749d7bf4d.png)
@@ -48,11 +60,12 @@ _STSkit_ enthält eine Implementierung der Stellwerksim Plugin-Schnittstelle in 
 - Einfahrts- und Ausfahrtstabellen
   - Abschätzung der effektiven Ein- und Ausfahrtszeiten
 - Anschlussmatrix
+- Rangierplan
 - Ereignisticker
 - Asynchrone, objektorientierte Python-Schnittstelle für Stellwerksim-Plugins
 
 
-Der Fokus des Projekts liegt auf der Auswertung von Fahrplandaten und der aktuellen Betriebslage, um eine möglichst reibungslose Disposition der Gleisanlagen zu ermöglichen.
+Der Fokus des Projekts liegt auf der Auswertung von Fahrplandaten und der aktuellen Betriebslage, um eine möglichst reibungslose Disposition der Züge zu ermöglichen.
 Verspätungen werden entlang der Zugketten hochgerechnet und können vom Fdl korrigiert werden.
 
 
@@ -60,7 +73,7 @@ Verspätungen werden entlang der Zugketten hochgerechnet und können vom Fdl kor
 
 In der aktuellen Version leistet mir _STSdispo_ bereits wertvolle Dienste beim Spielen von Stellwerksim.
 Das Programm hat allerdings noch einige Mängel, speziell was die Anwenderfreundlichkeit betrifft.
-Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, Konfigurationsdateien von Hand zu bearbeiten.
+Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, die Konfiguration zu bearbeiten (ab Version 2 gibt's im Modul _Einstellungen_ einen Editor).
 Ich hoffe trotzdem, dass das Programm für die einen oder anderen nützlich ist und bitte um Nachsicht und Geduld, wenn nicht alles reibungslos funktioniert.
 
 Als Alleinentwickler kann ich leider keine Garantien abgeben und nicht auf alle individuellen Problemfälle eingehen.
@@ -72,11 +85,11 @@ Wünsche und Nomenklaturprobleme (ich arbeite nicht bei der Bahn und kenne nicht
 
 #### Hauptsächliche Mängel
 
-* Die Plugin-Schnittstelle kennt nur Gleise, keine Bahnhöfe. Die Zuordnung von Gleisen zu Bahnhöfen ist daher oft fehlerhaft und muss von Hand in Konfigurationsdateien korrigiert werden.
+* Die Plugin-Schnittstelle kennt nur Gleise, keine Bahnhöfe. Die Zuordnung von Gleisen zu Bahnhöfen ist daher in gewissen Stellwerken fehlerhaft und muss von Hand korrigiert werden.
 * Die Streckenberechnung ist in einigen Stellwerken fehlerhaft, z.B. in solchen mit Schnellfahrstrecken, die über unsichtbare Bahnsteige mit dem Stammnetz verbunden sind, ohne dass effektiv ein Gleis besteht.
 
 
 #### Mitarbeit
 
 * Erfahrene Python-, Matplotlib- und Qt-Entwickler dürfen gerne beitragen.
-* Hosting von ausführbaren Programmdateien.
+* Community-Hosting von Konfigurationsdateien.
