@@ -6,7 +6,7 @@ _STSkit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a
 Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
 1. [[Quelltext|installation#Quelltext]]. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
-2. [[Ausführbare Programmdatei|installation#ausführbare-programmdatei]] für Windows. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Die Programmversion ist oft etwas älter, da neue Versionen nur sporadisch veröffentlicht werden. Der Programmstart dauert etwas länger als bei der Quelltext-Variante.
+2. [[Ausführbare Programmdatei|installation#ausführbare-programmdatei]] für Windows, Ubuntu und MacOS. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Die Programmdateien werden automatisch erstellt, die neuste Version kann u.U. noch unentdeckte Fehler enthalten.
 
 > STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
@@ -60,8 +60,7 @@ Nach der ersten Installation sind zum Starten nur die Schritte 3-4 nötig.
 
 ## Schritt 1: Programmdatei herunterladen
 
-Ausführbare Programmdateien für Windows werden unter [Releases](https://github.com/topological-state/stskit/releases) veröffentlicht.
-Lade die Zip-Datei `stsdispo.zip` herunter und entpacke sie in ein Verzeichnis deiner Wahl.
+Ausführbare Programmdateien für Windows (exe), Ubuntu (bin) und MacOS (app) werden soweit verfügbar unter [Releases](https://github.com/topological-state/stskit/releases/latest) im Abschnitt _Assets_ veröffentlicht.
 
 
 ## Schritt 2: Stellwerksim und STSdispo starten
@@ -132,3 +131,7 @@ By default, a log file `stskit.log` will be produced if errors are encountered. 
 ```
 --log-level DEBUG --log-file mylog.log
 ```
+
+# Compiled Binaries
+
+Compiled binaries for Ubuntu (bin), Windows (exe) and MacOS (app) are provided _without warranty_ at the [GitHub releases](https://github.com/topological-state/stskit/releases/latest) page under _Assets_.
