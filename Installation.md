@@ -5,8 +5,8 @@ English text [[below|installation#installing-python]].
 _STSkit_ läuft auf allen Plattformen, auf denen Python verfügbar ist (also u.a. Linux, Windows, MacOS). 
 Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
-1. [[Quelltext|installation#Quelltext]]. Dieser Weg wird empfohlen, erfordert aber (einfache) Operationen auf der Kommandozeile. Funktioniert auf allen Betriebssystemen, auf denen Python verfügbar ist. Das GitHub-Repository ist immer auf dem neusten Stand.
-2. [[Ausführbare Programmdatei|installation#ausführbare-programmdatei]] für Windows, Ubuntu und MacOS. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Die Programmdateien werden automatisch erstellt, die neuste Version kann u.U. noch unentdeckte Fehler enthalten.
+1. [[Quelltext|installation#Quelltext]]. Funktioniert auf allen Systemen, auf denen Python verfügbar ist, erfordert aber (einfache) Operationen auf der Kommandozeile. Das GitHub-Repository ist immer auf dem neusten Stand.
+2. [[Ausführbare Programmdatei|installation#ausführbare-programmdatei]] für Windows, Ubuntu (latest LTS) und MacOS. Programmdateien werden nach bestem Wissen erstellt, es gibt keine Garantie, dass sie in allen Umgebungen funktionieren und frei von Fehlern oder schädlichem Code sind. Die Programmdateien werden automatisch erstellt und nicht getestet. Bei Problemen bitte einen Issue melden und bis zur Behebung eine ältere Version verwenden..
 
 > STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
@@ -52,6 +52,11 @@ uv run stsdispo.py
 
 uv lädt die notwendigen Python-Pakte herunter und startet das Programm.
 Das Hauptfenster von STSdispo öffnet und verbindet sich mit dem laufenden Stellwerk.
+Wenn beim Starten, Fehler auftreten, die Umgebung mit folgendem Befehl aktualisieren, und das Programm nochmals starten.
+
+```
+uv sync
+```
 
 Nach der ersten Installation sind zum Starten nur die Schritte 3-4 nötig.
 
@@ -116,7 +121,11 @@ uv run stsdispo.py
 ```
 
 STSdispo will open its main window and connect to the locally running stellwerk. To terminate STSdispo, close the main window.
+If the program does not start, you may need to sync the environment and retry:
 
+```
+uv sync
+```
 
 # Command Line Options
 
@@ -134,4 +143,4 @@ By default, a log file `stskit.log` will be produced if errors are encountered. 
 
 # Compiled Binaries
 
-Compiled binaries for Ubuntu (bin), Windows (exe) and MacOS (app) are provided _without warranty_ at the [GitHub releases](https://github.com/topological-state/stskit/releases/latest) page under _Assets_.
+Compiled binaries for the latest versions of Ubuntu (bin), Windows (exe) and MacOS (app) are provided _without warranty_ at the [GitHub releases](https://github.com/topological-state/stskit/releases/latest) page under _Assets_. Note that binaries are created automatically and not tested. In case of unknown problems, please report them and try with an older version.
