@@ -1,9 +1,10 @@
 # Neue Version!
 
-Der Quelltext der neuen Version 2 ist ab jetzt im master-Branch verfügbar.
+Der Quelltext der neuen Version 2 ist im master-Branch aktuell verfügbar.
 Die Installation wurde vereinfacht, siehe Installationsseite.
-Ausführbare Pakete für Windows sind noch in Arbeit.
-Die Dokumentation auf diesen Seiten wird ebenso demnächst angepasst.
+Ausführbare Pakete für Windows, Ubuntu und MacOS sind unter Releases verfügbar.
+Die Dokumentation auf diesen Seiten hinkt etwas hinterher, wird aber vorzu angepasst.
+Das Programm funktioniert noch nicht zu 100% wie gewünscht, sollte aber gut brauchbar sein.
 
 Hinweis: Die neue Version benutzt ein anderes Konfigurationsschema!
 Die alten Dateien werden stillschweigend auf das neue Schema konvertiert.
@@ -74,8 +75,8 @@ Verspätungen werden entlang der Zugketten hochgerechnet und können vom Fdl kor
 
 In der aktuellen Version leistet mir _STSdispo_ bereits wertvolle Dienste beim Spielen von Stellwerksim.
 Das Programm hat allerdings noch einige Mängel, speziell was die Anwenderfreundlichkeit betrifft.
-Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, die Konfiguration zu bearbeiten (ab Version 2 gibt's im Modul _Einstellungen_ einen Editor).
-Ich hoffe trotzdem, dass das Programm für die einen oder anderen nützlich ist und bitte um Nachsicht und Geduld, wenn nicht alles reibungslos funktioniert.
+Wer den maximalen Nutzen ziehen will, wird nicht darum herum kommen, die Konfiguration zu bearbeiten (Modul _Einstellungen_).
+Ich hoffe trotzdem, dass das Programm nützlich ist und bitte um Nachsicht und Geduld, wenn nicht alles reibungslos funktioniert.
 
 Als Alleinentwickler kann ich leider keine Garantien abgeben und nicht auf alle individuellen Problemfälle eingehen.
 Helft euch bitte auch untereinander, in den [Discussions](https://github.com/topological-state/stskit/discussions), 
@@ -84,10 +85,10 @@ Offensichtliche Fehler könnt ihr unter [Issues](https://github.com/topological-
 Wünsche und Nomenklaturprobleme (ich arbeite nicht bei der Bahn und kenne nicht alle Begriffe) in den [Discussions](https://github.com/topological-state/stskit/discussions).
 
 
-#### Hauptsächliche Mängel
+#### Grundlegende Probleme
 
-* Die Plugin-Schnittstelle kennt nur Gleise, keine Bahnhöfe. Die Zuordnung von Gleisen zu Bahnhöfen ist daher in gewissen Stellwerken fehlerhaft und muss von Hand korrigiert werden.
-* Die Streckenberechnung ist in einigen Stellwerken fehlerhaft, z.B. in solchen mit Schnellfahrstrecken, die über unsichtbare Bahnsteige mit dem Stammnetz verbunden sind, ohne dass effektiv ein Gleis besteht.
+* Die Plugin-Schnittstelle vom Stellwerk-Sim gibt nur Gleise an, keine Bahnhöfe. Die Zuordnung von Gleisen zu Bahnhöfen ist daher in vielen Stellwerken fehlerhaft und muss von Hand korrigiert werden (im Modul _Einstellungen_).
+* Die Streckenberechnung ist in einigen Stellwerken fehlerhaft, z.B. bei Haltepunkten oder Umfahrungen.
 
 
 #### Mitarbeit
