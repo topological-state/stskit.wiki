@@ -13,7 +13,7 @@ Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
 # Quelltext
 
-Die folgende Anleitung gilt für STSdispo Version 2 (Repository-Branch _version2_).
+Die folgende Anleitung gilt für die aktuelle Version von STSdispo (Repository-Branch `master`).
 
 Die empfohlene Python-Version ist 3.12. STSkit ist kompatibel mit Python 3.10-3.12.
 Zur Installation wird uv verwendet.
@@ -27,12 +27,18 @@ Andere Paketmanager (conda, pip) können verwendet werden, werden aber hier nich
 
 ## Schritt 2: STSkit herunterladen
 
-Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/version2.zip) aus dem GitHub-Repository herunterladen und in ein Zielverzeichnis deiner Wahl entpacken.
+Quellcode als [zip-File](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) aus dem GitHub-Repository herunterladen und in ein Zielverzeichnis deiner Wahl entpacken.
 
 Anwender, die mit `git` vertraut sind, können alternativ das Repository klonen:
 
 ```
-git clone -b version2 https://github.com/topological-state/stskit.git
+git clone https://github.com/topological-state/stskit.git
+```
+
+Die neuste Version wird danach jeweils durch folgenden Befehl heruntergeladen:
+
+```
+git pull
 ```
 
 
@@ -91,11 +97,11 @@ Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im akt
 
 # Installation from Source Code
 
-The following instructions apply to version 2 of STSdispo (`version2` branch in the repo).
+The following instructions apply to the current version of STSdispo (`master` branch in the repo).
 The recommended Python version is 3.12. stskit is compatible with 3.10-3.12.
 
 The following instructions are based on the recommended [uv package manager](https://docs.astral.sh/uv/). 
-uv is a smar package manager that reduces the number of installation steps to a minimum. 
+uv is a smart package manager that reduces the number of installation steps to a minimum. 
 Other package managers (conda, pip) or the official [Python binaries](https://www.python.org/downloads/) using packages from [https://pypi.org/](PyPI) should work as well but will not be covered here.
 
 
@@ -106,7 +112,7 @@ Install uv according to [their installation instructions](https://docs.astral.sh
 
 ## Step 2: Installing stskit
 
-Download the STSkit source code from the Github repository, version2 branch. Users familiar with `git` may choose to clone the repository, all others should just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of their choice.
+Download the STSkit source code from the Github repository. Users familiar with `git` may choose to clone the repository, all others should just download a [zip file](https://github.com/topological-state/stskit/archive/refs/heads/master.zip) and unpack it to a directory of their choice.
 
 ## Step 3: Running Stellwerksim
 
