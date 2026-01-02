@@ -10,12 +10,14 @@ Es gibt zwei Wege, das Programm einzurichten und auszuführen:
 
 > STSdispo Version 2 verwendet ein neues Konfigurationsschema. Die alten Konfigurationsdaten werden automatisch migriert. Es wird empfohlen, ein Backup der alten Konfigurationsdateien zu erstellen.
 
+> Die Versionen ab 2026 benötigen mindestens die Python-Version 3.12!
+> Bitte aktualisiert eure uv-Umgebung mittels `uv sync`!
 
 # Quelltext
 
 Die folgende Anleitung gilt für die aktuelle Version von STSdispo (Repository-Branch `master`).
 
-Die empfohlene Python-Version ist 3.12. STSkit ist kompatibel mit Python 3.10-3.12.
+Die empfohlene Python-Version ist 3.12. STSkit ist kompatibel mit Python 3.12 und neuer.
 Zur Installation wird uv verwendet.
 
 
@@ -98,7 +100,7 @@ Wenn Fehler auftreten, erstellt STSdispo eine Protokolldatei `stskit.log` im akt
 # Installation from Source Code
 
 The following instructions apply to the current version of STSdispo (`master` branch in the repo).
-The recommended Python version is 3.12. stskit is compatible with 3.10-3.12.
+The recommended Python version is 3.12. stskit is compatible with 3.12 and later.
 
 The following instructions are based on the recommended [uv package manager](https://docs.astral.sh/uv/). 
 uv is a smart package manager that reduces the number of installation steps to a minimum. 
